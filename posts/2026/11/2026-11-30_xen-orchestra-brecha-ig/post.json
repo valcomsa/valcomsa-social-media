@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-30_xen-orchestra-brecha-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-11-30T16:00:00-05:00",
+  "status": "ready",
+  "pillar": "despertar",
+  "campaign": "actualidad",
+  "title": "Falla crítica en Xen Orchestra: bypass de autenticación bajo explotación activa",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Sus antivirus vigilan cada máquina virtual. *Nadie* vigilaba a quien las administra.",
+      "body": "Según BleepingComputer y SecurityWeek, nov 2026.",
+      "image": {
+        "file": "images/01-datacenter-racks.jpg",
+        "mode": "full",
+        "position": "50% 45%",
+        "brief": "Pasillo de centro de datos con racks de servidores",
+        "rights": "Pexels, https://www.pexels.com/photo/blue-and-black-lighted-hallway-4508751/, título 'Server Racks on Data Center', fotógrafo Brett Sayles, licencia Pexels (Free)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que se sabe hoy",
+      "title": "Cuatro datos del caso",
+      "items": [
+        "Falla crítica en el orquestador Xen Orchestra.",
+        "Permite eludir el login y tomar control total.",
+        "Explotación activa, confirmada por BleepingComputer y SecurityWeek.",
+        "Vates: identificador VSA-2026-062, todavía sin CVE."
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Quien controla el hipervisor controla *todas* sus máquinas virtuales.",
+      "body": "El análisis de infraestructura revisa quién administra lo que administra su operación, no solo cada servidor por separado.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: sus antivirus vigilan cada máquina virtual, nadie vigilaba a quien las administra. Pasillo de centro de datos con racks de servidores.",
+    "Cuatro datos del caso: falla crítica en Xen Orchestra, bypass de autenticación con privilegios de administrador, explotación activa confirmada, identificada como VSA-2026-062 sin CVE asignado.",
+    "Cierre: quien controla el hipervisor controla todas sus máquinas virtuales. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "BleepingComputer, 10 nov 2026: https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers",
+    "SecurityWeek, nov 2026: https://securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
