@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-01_boston-scientific-vishing-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-01T16:00:00-05:00",
+  "status": "ready",
+  "pillar": "despertar",
+  "campaign": "actualidad",
+  "title": "Vishing en Boston Scientific: el eslabón humano, no el firewall",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "No fue un firewall roto. Fue una llamada *contestada*.",
+      "body": "Según SecurityWeek, nov 2026.",
+      "image": {
+        "file": "images/01-ejecutivo-llamada.jpg",
+        "mode": "full",
+        "position": "50% 25%",
+        "brief": "Ejecutivo en traje contestando una llamada junto a un ventanal",
+        "rights": "Pexels, https://www.pexels.com/photo/a-man-wearing-a-corporate-attire-talking-on-a-phone-6699308/, título 'A Man Wearing a Corporate Attire Talking on a Phone', fotógrafo Gustavo Fring, licencia Pexels (Free)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que confirmó la empresa",
+      "title": "Cuatro datos del caso",
+      "items": [
+        "Boston Scientific, multinacional de tecnología médica.",
+        "El acceso fue por vishing, no por una falla técnica.",
+        "Descargaron datos del 7 al 12 de mayo de 2026.",
+        "Más de 100 mil personas afectadas; cifras aún en disputa."
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "El firewall más caro no detiene una *llamada* bien actuada.",
+      "body": "El análisis de infraestructura revisa también sus políticas de verificación de identidad, no solo su perímetro técnico.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: no fue un firewall roto, fue una llamada contestada. Ejecutivo en traje hablando por teléfono junto a un ventanal.",
+    "Cuatro datos del caso: Boston Scientific, vishing como vector de acceso, descarga de datos entre el 7 y 12 de mayo, más de 100 mil personas afectadas.",
+    "Cierre: el firewall más caro no detiene una llamada bien actuada. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "SecurityWeek, nov 2026: https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
