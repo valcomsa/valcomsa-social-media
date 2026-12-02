@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-02_canada-brecha-ia-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-02T16:00:00-05:00",
+  "status": "ready",
+  "pillar": "despertar",
+  "campaign": "actualidad",
+  "title": "Brecha en Global Affairs Canada: el gobierno confirma herramientas de IA",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Un gobierno del G7 lo confirmó: *la IA* ya ataca a escala estatal.",
+      "body": "Según CBC y CP24, dic 2026.",
+      "image": {
+        "file": "images/01-fachada-vidrio.jpg",
+        "mode": "full",
+        "position": "50% 40%",
+        "brief": "Fachada de edificio de vidrio genérico, vista desde abajo",
+        "rights": "Pexels, https://www.pexels.com/photo/modern-glass-skyscraper-against-blue-sky-37320179/, título 'Modern Glass Skyscraper against Blue Sky', fotógrafo wal_ 172619, licencia Pexels (Free)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que confirmó el gobierno",
+      "title": "Cuatro datos del caso",
+      "items": [
+        "El primer ministro Mark Carney confirmó la brecha el 1 de diciembre.",
+        "Más de 125 mil archivos; unas 4,600 personas y organizaciones.",
+        "Afectó el sistema de permisos de exportación de Global Affairs Canada.",
+        "Las autoridades señalan herramientas habilitadas por IA."
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Si un gobierno del G7 fue vulnerado, *su* perímetro también es alcanzable.",
+      "body": "El análisis de infraestructura mide qué tan preparada está su operación frente a ataques que ya no son manuales.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: un gobierno del G7 confirmó que la IA ya ataca a escala estatal. Fachada de edificio de vidrio.",
+    "Cuatro datos del caso: Mark Carney confirma la brecha, más de 125 mil archivos y 4,600 afectados, sistema de permisos de exportación de Canadá, herramientas de IA señaladas por las autoridades.",
+    "Cierre: si un gobierno del G7 fue vulnerado, su perímetro también es alcanzable. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "Shattered.io, 1-2 dic 2026: https://shattered.io/carney-canadian-government-data-breach-125000-files-global-affairs-dec-2/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
