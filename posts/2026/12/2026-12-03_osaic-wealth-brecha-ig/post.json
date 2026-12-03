@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-03_osaic-wealth-brecha-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-03T16:00:00-05:00",
+  "status": "ready",
+  "pillar": "despertar",
+  "campaign": "actualidad",
+  "title": "Brecha en Osaic Wealth: 3.3 millones de personas expuestas en nueve días",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "3.3 millones de clientes. *Nueve días* de acceso.",
+      "body": "Según SecurityWeek, dic 2026.",
+      "image": {
+        "file": "images/01-calculadora-escritorio.jpg",
+        "mode": "full",
+        "position": "60% 55%",
+        "brief": "Escritorio de oficina con calculadora, documentos financieros y laptop, luz fría",
+        "rights": "Pexels, https://www.pexels.com/photo/a-calculator-on-a-desk-20552572/, título 'A Calculator on a Desk', fotógrafo Jakub Zerdzicki, licencia Pexels (Free)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que confirmó la firma",
+      "title": "Cuatro datos del caso",
+      "items": [
+        "Osaic Wealth, firma de asesoría patrimonial en EE.UU.",
+        "Intrusión del 1 al 9 de noviembre.",
+        "3,336,120 personas: nombres, SSN, cuentas y teléfonos expuestos.",
+        "Según SecurityWeek, ningún grupo reclamó el ataque."
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Nueve días de acceso sin detección: *una eternidad* para cualquier atacante.",
+      "body": "El análisis de infraestructura mide cuánto tardaría su operación en detectar una intrusión como esta.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: 3.3 millones de clientes, nueve días de acceso. Escritorio con calculadora y documentos financieros.",
+    "Cuatro datos del caso: Osaic Wealth, firma de asesoría patrimonial en EE.UU.; intrusión del 1 al 9 de noviembre; 3,336,120 personas con nombres, SSN, cuentas y teléfonos expuestos; ningún grupo reclamó el ataque según SecurityWeek.",
+    "Cierre: nueve días de acceso sin detección es una eternidad para cualquier atacante. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "SecurityWeek, 2 dic 2026: https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
