@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-04_accenture-inc-ransom-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-04T16:00:00-05:00",
+  "status": "ready",
+  "pillar": "despertar",
+  "campaign": "actualidad",
+  "title": "Accenture investiga reclamo de INC Ransom: 35 GB y evaluaciones de seguridad expuestas",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Accenture, 35 GB reclamados. Nadie es *inmune*.",
+      "body": "Según SecurityWeek, dic 2026.",
+      "image": {
+        "file": "images/01-servidor-azul.jpg",
+        "mode": "full",
+        "position": "30% 50%",
+        "brief": "Servidor o rack de datacenter en luz azul fría, sin logos, espacio negativo para texto",
+        "rights": "Pexels, https://www.pexels.com/photo/close-up-of-a-blue-server-rack-in-datacenter-37730211/, título 'Close-up of a Blue Server Rack in Datacenter', fotógrafo panumas nikhomkhai, licencia Pexels (Free)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que confirmó la firma",
+      "title": "Cuatro datos del caso",
+      "items": [
+        "INC Ransom publicó capturas el 1 de diciembre.",
+        "Reclama 35 GB de evaluaciones y credenciales S3.",
+        "Accenture investiga; no confirma el robo de datos.",
+        "Limitado, dice la firma, a un solo cliente."
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Auditar la seguridad del proveedor es *tan urgente* como auditar la suya.",
+      "body": "El análisis de infraestructura evalúa también la exposición que traen sus proveedores y aliados tecnológicos.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: Accenture, 35 GB reclamados, nadie es inmune. Servidor de datacenter en luz azul.",
+    "Cuatro datos del caso: INC Ransom publicó capturas el 1 de diciembre; reclama 35 GB de evaluaciones de seguridad y credenciales S3; Accenture investiga pero no confirma el robo; dice que el evento está limitado a un solo cliente.",
+    "Cierre: auditar la seguridad del proveedor es tan urgente como auditar la propia. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "SecurityWeek, 3 dic 2026: https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+    "Accenture plc, perfil corporativo (sede, países de operación, clientes Fortune Global 500): https://en.wikipedia.org/wiki/Accenture"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
