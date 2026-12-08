@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-08_nhn-payco-brecha-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-08T17:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "NHN PAYCO confirma brecha en Corea del Sur",
+  "first_comment": "Otro operador de pagos que confirma una brecha. La pregunta no es si le va a pasar, es cuándo.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "5.7 millones de usuarios, *expuestos* en Corea.",
+      "body": "NHN PAYCO, plataforma de pagos coreana. Según KED Global, dic 2026.",
+      "image": {
+        "file": "images/01-terminal-pago-contactless.jpg",
+        "mode": "full",
+        "position": "50% 40%",
+        "brief": "Primer plano de una mano acercando un teléfono a un datáfono para pago por aproximación, tonos fríos azules, sin rostros ni logos visibles.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "Si fuera aquí",
+      "value": "0,1% – 1%",
+      "label": "de su facturación anual: la multa de la LOPDP por una brecha de datos personales como esta.",
+      "source": "LOPDP, arts. 71 y 72."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Esa multa es dinero que *no tiene que perder*.",
+      "body": "El análisis de infraestructura evita la sanción y protege lo que ya factura, antes de que un incidente le cueste caro.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Primer plano de una mano sosteniendo un teléfono junto a un datáfono para un pago por aproximación, en tonos azules.",
+    "Cifra: el rango de la multa de la LOPDP por una brecha de datos personales.",
+    "Cierre con el llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "NHN PAYCO confirma brecha de datos que afecta a 5.7 millones de usuarios y 360,000 comercios: KED Global, 8 dic 2026, https://www.kedglobal.com/tech,-media-telecom/newsView/ked202612080005",
+    "NHN PAYCO, perfil corporativo (pertenece a NHN Corporation, con sede en Seongnam, Corea del Sur): https://www.nhn.com/en/company/relatedCompany.nhn",
+    "Multas de 0.1% a 1% del volumen de negocio por brechas de datos personales: Ley Orgánica de Protección de Datos Personales, arts. 71 y 72"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
