@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-09_munich-re-ciberataque-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-09T17:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Munich Re apaga sistemas globales tras ciberataque",
+  "first_comment": "Una reaseguradora global tuvo que apagar todo. La pregunta no es si le va a pasar, es cuándo.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Munich Re *apagó* sus sistemas en todo el mundo.",
+      "body": "La reaseguradora alemana, matriz de ERGO y MEAG. Según SecurityWeek, dic 2026.",
+      "image": {
+        "file": "images/01-server-rack-azul.jpg",
+        "mode": "full",
+        "position": "30% 50%",
+        "brief": "Pasillo de un centro de datos con racks de servidores iluminados en tonos azules, sin personas ni logos de marcas reales.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "El costo real",
+      "value": "USD 15,000",
+      "label": "por minuto: lo que pierde en promedio una empresa global por cada minuto sin sistemas.",
+      "source": "Splunk, The Hidden Costs of Downtime 2026."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Cada minuto offline es *dinero que no vuelve*.",
+      "body": "El análisis de infraestructura prueba su continuidad y segmentación antes de que un incidente la detenga.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Pasillo de un centro de datos con racks de servidores iluminados en tonos azules.",
+    "Cifra: lo que pierde una empresa global promedio por cada minuto de sistemas fuera de línea.",
+    "Cierre con el llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "Munich Re Group begins restoring online services (comunicado oficial, 7 dic 2026): https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+    "Cyberattacks hit several Munich Re group companies: SecurityWeek, 9 dic 2026, https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+    "Costo de downtime (USD 15,000 por minuto, promedio Global 2000): Splunk, The Hidden Costs of Downtime 2026"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
