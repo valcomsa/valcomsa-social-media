@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-10_woolworths-brecha-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-11T10:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Woolworths apaga sus servicios tras brecha de datos",
+  "first_comment": "Catorce millones de clientes, y la cadena tuvo que apagar su tienda en línea entera. ¿Su empresa sabe cuánto le costaría algo así?",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "14 millones de clientes *expuestos* en Australia.",
+      "body": "Woolworths Group, la mayor cadena de supermercados de Australia. Según BleepingComputer, dic 2026.",
+      "image": {
+        "file": "images/01-pago-contactless-generico.jpg",
+        "mode": "full",
+        "position": "40% 50%",
+        "brief": "Cierre de un pago sin contacto en la caja de un supermercado, con canasta y verduras, sin rostros identificables ni logos de marcas reales.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "Si fuera aquí",
+      "value": "0,1% – 1%",
+      "label": "de su facturación anual: la multa de la LOPDP por una brecha de datos personales como esta.",
+      "source": "LOPDP, arts. 71 y 72."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Prevenir esa multa es *dinero que no pierde*.",
+      "body": "El análisis de infraestructura identifica brechas de cumplimiento antes de que una filtración masiva le cueste caro.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Pago sin contacto en la caja de un supermercado, con una canasta de verduras.",
+    "Cifra: la multa de la LOPDP por una brecha de datos personales.",
+    "Cierre con el llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "Woolworths discloses data breach affecting up to 14 million Australians: BleepingComputer, 4 dic 2026, https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+    "Woolworths shuts down website, online shopping after new breach: BleepingComputer, 8 dic 2026, https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
+    "Woolworths Group, comunicado oficial 'Cyber incident', actualizado 7 dic 2026: https://woolworthsgroup.com.au/au/en/cyber-incident.html"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
