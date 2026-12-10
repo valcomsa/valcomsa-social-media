@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-10_nestle-emperador-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-10T21:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Nestlé investiga ciberataque de 80 millones de dólares",
+  "first_comment": "La empresa aún investiga, no ha confirmado la brecha. Pero el costo de investigar ya corre, se confirme o no.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Nestlé *investiga* un ciberataque de 80 millones.",
+      "body": "La mayor empresa de alimentos del mundo, tras el reclamo del grupo Emperador. Según BleepingComputer, dic 2026.",
+      "image": {
+        "file": "images/01-latas-produccion-generica.jpg",
+        "mode": "full",
+        "position": "50% 40%",
+        "brief": "Latas metálicas en una línea de producción industrial, sin personas ni logos de marcas reales.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "El costo real",
+      "value": "USD 1.7 M",
+      "label": "es el costo promedio de recuperarse de un ataque de ransomware, se pague o no el rescate.",
+      "source": "Sophos, State of Ransomware 2026."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Prevenir cuesta menos que *investigar a ciegas*.",
+      "body": "El análisis de infraestructura prueba su capacidad de respuesta antes de que un reclamo de este tipo la tome por sorpresa.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Latas metálicas en una línea de producción industrial.",
+    "Cifra: el costo promedio de recuperarse de un ataque de ransomware.",
+    "Cierre con el llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "Nestlé investigates cyberattack claimed by two hacking groups: BleepingComputer, 8 dic 2026, https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "The State of Ransomware 2026 (costo promedio de recuperación: USD 1.7 millones): Sophos, 2026, https://www.sophos.com/en-us/content/state-of-ransomware"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
