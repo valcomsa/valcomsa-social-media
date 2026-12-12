@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-12_avant-brecha-datos-crediticios-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-13T09:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Avant expone casi 11 millones de registros crediticios",
+  "first_comment": "Casi 11 millones de personas, y los datos expuestos incluyen reportes de crédito. En una fintech, el dato es el negocio.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Casi *11 millones* de registros crediticios expuestos.",
+      "body": "Avant, plataforma de crédito digital en EE. UU. Según Oregon DOJ / eSecurityPlanet, dic 2026.",
+      "image": {
+        "file": "images/01-manos-tarjeta-celular-generica.jpg",
+        "mode": "full",
+        "position": "50% 35%",
+        "brief": "Foto real, sobria, luz fría: manos sosteniendo celular y tarjeta de crédito genérica para un pago/crédito digital, sin logos visibles ni rostro identificable, orientación vertical, mínimo 1080x1350.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "Plataformas de crédito digital, bajo la Ley Fintech",
+      "value": "0,1% – 1%",
+      "label": "de su facturación anual: la multa de la LOPDP si una brecha así expone datos personales en Ecuador.",
+      "source": "LOPDP, arts. 71 y 72."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Cumplir la Ley Fintech es *dinero que no pierde*.",
+      "body": "El análisis de infraestructura identifica brechas de cumplimiento antes de que una filtración de datos crediticios le cueste caro.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Persona usando una aplicación de banca o crédito digital en su teléfono celular, imagen genérica sin logos.",
+    "Slide con la cifra 0,1% a 1% de la facturación anual como multa de la LOPDP por brecha de datos personales, según arts. 71 y 72.",
+    "Slide de cierre: 'Cumplir la Ley Fintech es dinero que no pierde', con llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "Avant Data Breach Affects Nearly 11 Million: eSecurityPlanet, 8 dic 2026, https://www.esecurityplanet.com/threats/news-avant-data-breach-nearly-11-million/",
+    "Avant data breach 11 million people personal financial information: CyberInsider, 8 dic 2026, https://cyberinsider.com/avant-data-breach-11-million-people-personal-financial-information/",
+    "WebBank partner Avant hit by n0n; 11M people affected: American Banker, dic 2026, https://www.americanbanker.com/news/webbank-partner-avant-hit-by-n0n-11m-people-affected"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
