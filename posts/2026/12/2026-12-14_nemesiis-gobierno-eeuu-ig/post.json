@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-14_nemesiis-gobierno-eeuu-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-14T20:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "81 servidores de EE. UU. comprometidos en menos de 13 horas",
+  "first_comment": "El parche salió el 8 de diciembre. El atacante ya tenía el control dos días después. Parchar no basta si ya entraron.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "*81 servidores* de EE. UU. comprometidos en menos de 13 horas.",
+      "body": "Explotación de NemesIIS con un framework de IA ofensiva. Según SOCRadar / Help Net Security, dic 2026.",
+      "image": {
+        "file": "images/01-servidor-datacenter-generico.jpg",
+        "mode": "full",
+        "position": "50% 40%",
+        "brief": "Foto real, sobria, luz fría: rack de servidores o centro de datos, sin logos visibles ni personas identificables, orientación vertical, mínimo 1080x1350.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "point",
+      "number": "01",
+      "title": "Parchar no basta",
+      "body": "Microsoft corrigió la falla el 8 de diciembre. El webshell ya estaba instalado en 81 servidores el 10. El parche no elimina lo que ya entró, ni invalida las credenciales ya robadas."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Mitigar antes de *lo inevitable*.",
+      "body": "El análisis de infraestructura identifica lo que tiene expuesto a internet, antes de que un exploit de un día lo encuentre primero.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Rack de servidores en un centro de datos, imagen genérica sin logos ni personas.",
+    "Slide: 'Parchar no basta' — el parche de Microsoft del 8 de diciembre no eliminó el webshell ya instalado en 81 servidores el 10 de diciembre.",
+    "Slide de cierre: 'Mitigar antes de lo inevitable', con llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "81 US government servers hacked with AI in under 13 hours: Pasquale Pillitteri, 11 dic 2026, https://pasqualepillitteri.it/en/news/42007/us-government-servers-hacked-ai-nemesiis",
+    "U.S. Government Hit by NemesIIS (CVE-2026-142748) Hours After PoC: SOCRadar, dic 2026, https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/",
+    "NemesIIS: How the campaign evolved: Field Effect, 10 dic 2026, https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
