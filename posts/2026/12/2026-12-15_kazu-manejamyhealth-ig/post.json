@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-15_kazu-manejamyhealth-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-15T20:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "KAZU: arresto en Marruecos por filtración de datos de salud en Nueva Zelanda (15 dic 2026)",
+  "first_comment": "El operador cayó. Los 99.416 historiales médicos que ya circularon, no vuelven.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "El riesgo no siempre está en *su* red.",
+      "body": "Según Policía de Nueva Zelanda, dic. 2026",
+      "image": {
+        "file": "images/01-gabinete-archivo-generico.jpg",
+        "mode": "full",
+        "position": "center",
+        "brief": "Gabinetes de almacenamiento metálico genéricos, con etiquetas en blanco, sin logos ni personas",
+        "rights": "licenciada: Pexels (Brett Sayles)"
+      }
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "Filtración de datos de salud, Nueva Zelanda",
+      "value": "99.416",
+      "label": "pacientes con historiales médicos expuestos vía la plataforma que los alojaba, no por sus propios hospitales",
+      "source": "Policía de Nueva Zelanda / ITnews, dic. 2026"
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "El verdadero gasto es *no saberlo*.",
+      "body": "Antes de preguntar quién tiene la culpa, pregúntese qué parte de su información depende de un proveedor que usted no audita.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Gabinetes de almacenamiento metálico cerrados, con etiquetas en blanco, luz fría, sin personas ni logos",
+    "Cifra 99.416 pacientes con historiales médicos expuestos, fuente Policía de Nueva Zelanda e ITnews, diciembre 2026",
+    "Cierre: el verdadero gasto es no saber qué está expuesto. Solicite su análisis de infraestructura"
+  ],
+  "sources": [
+    "https://www.police.govt.nz/node/87416",
+    "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073",
+    "https://www.1news.co.nz/2026/12/12/person-arrested-in-morocco-over-managemyhealth-cyber-attack/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
