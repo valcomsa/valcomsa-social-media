@@ -2,7 +2,7 @@
   "id": "2026-12-16_aseguradoras-metlife-athene-allstate-ig",
   "network": "instagram",
   "format": "carousel",
-  "publish_at": "2026-12-16T15:30:00-05:00",
+  "publish_at": "2026-12-16T11:53:00-05:00",
   "status": "ready",
   "pillar": "ciberseguridad",
   "campaign": "no-es-si-es-cuando",
@@ -51,7 +51,7 @@
   ],
   "buffer": {
     "post_id": "6b22c0027a580eacd93d0a65",
-    "scheduled_at": "2026-12-16T20:30:00.000Z",
+    "scheduled_at": "publicado de inmediato (shareNow)",
     "linkedin_post_id": "6b22c00e7a580eacd93d0e07"
   }
 }
