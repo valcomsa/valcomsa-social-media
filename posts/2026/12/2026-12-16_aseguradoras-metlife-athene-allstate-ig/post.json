@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-16_aseguradoras-metlife-athene-allstate-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-16T15:30:00-05:00",
+  "status": "draft",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Tres aseguradoras de EE. UU. (MetLife, Allstate, Athene) reportan incidentes la misma semana, dic. 2026",
+  "first_comment": "¿Llamar a un ataque \"impulsado por IA\" cambia algo para la gerencia, o es solo una forma de explicar lo inexplicable?",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "*Tres* aseguradoras, una misma semana.",
+      "body": "Según presentaciones ante la SEC, dic. 2026",
+      "image": {
+        "file": "images/01-edificio-cristal-generico.jpg",
+        "mode": "full",
+        "position": "center",
+        "brief": "Vista de ángulo bajo de una torre de oficinas de cristal, luz fría, sin logos ni personas",
+        "rights": "licenciada: Pexels (Mathias Reding)"
+      }
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Lo que reportaron a la SEC, dic. 2026",
+      "title": "Misma industria, mismo mes",
+      "items": [
+        "MetLife: datos expuestos en su portal de beneficios (18 nov)",
+        "Allstate: actividad que la empresa atribuye a IA (18 nov)",
+        "Athene: acceso no autorizado a datos personales (9 dic)"
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "La pregunta no es *quién* ataca.",
+      "body": "Antes de debatir si fue IA o no, pregúntese si sabe qué parte de su infraestructura quedaría expuesta mañana.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Vista de ángulo bajo de una torre de oficinas de cristal contra un cielo nublado, sin personas ni logos",
+    "Lista: MetLife, Allstate y Athene reportaron incidentes de ciberseguridad a la SEC en la misma semana de diciembre de 2026",
+    "Cierre: la pregunta no es quién ataca, sino si usted sabe qué parte de su infraestructura queda expuesta. Solicite su análisis de infraestructura"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+    "https://openclassactions.com/news/data-breaches/athene-data-breach.php"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
