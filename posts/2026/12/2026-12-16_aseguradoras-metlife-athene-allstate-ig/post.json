@@ -3,7 +3,7 @@
   "network": "instagram",
   "format": "carousel",
   "publish_at": "2026-12-16T15:30:00-05:00",
-  "status": "draft",
+  "status": "ready",
   "pillar": "ciberseguridad",
   "campaign": "no-es-si-es-cuando",
   "title": "Tres aseguradoras de EE. UU. (MetLife, Allstate, Athene) reportan incidentes la misma semana, dic. 2026",
@@ -50,7 +50,8 @@
     "https://openclassactions.com/news/data-breaches/athene-data-breach.php"
   ],
   "buffer": {
-    "post_id": "",
-    "scheduled_at": ""
+    "post_id": "6b22c0027a580eacd93d0a65",
+    "scheduled_at": "2026-12-16T20:30:00.000Z",
+    "linkedin_post_id": "6b22c00e7a580eacd93d0e07"
   }
 }
