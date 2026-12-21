@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-21_nemesiis-seguimiento-li",
+  "network": "linkedin",
+  "format": "document",
+  "publish_at": "2026-12-21T14:30:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "NemesIIS, una semana después: el conteo sigue subiendo",
+  "first_comment": "El parche salió el 8 de diciembre. Siete días después, el número de víctimas confirmadas no bajó: subió.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "El parche salió. La explotación *sigue activa*.",
+      "body": "Según Huntress / SecurityWeek y SOCRadar, dic 2026."
+    },
+    {
+      "layout": "point",
+      "number": "01",
+      "title": "Qué pasó",
+      "body": "Microsoft corrigió NemesIIS (CVE-2026-142748), una falla crítica en IIS/ASP.NET, el 8 de diciembre. El 10, un atacante ya tenía webshells funcionales en 81 servidores de gobierno de EE. UU., usando un framework de ataque con IA que automatizó el reconocimiento y la explotación."
+    },
+    {
+      "layout": "stat",
+      "eyebrow": "Una semana después",
+      "value": "3.395",
+      "label": "servidores comprometidos en 3.066 organizaciones",
+      "source": "Según SecurityWeek, citando a Huntress, dic 2026"
+    },
+    {
+      "layout": "point",
+      "number": "02",
+      "title": "Por qué le importa, aunque no use estos sistemas",
+      "body": "SOCRadar confirma cerca de 80 agencias de gobierno de EE. UU. entre las víctimas, incluidas NASA y el Departamento de Energía. El patrón es el mismo en cualquier sector: un parche disponible no detiene a un atacante que automatiza la explotación con IA más rápido de lo que una organización puede reaccionar."
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Qué revisar",
+      "title": "Antes de asumir que \"ya se parchó\"",
+      "items": [
+        "¿Sabe qué activos de su infraestructura quedaron expuestos a internet antes del parche?",
+        "¿Un parche aplicado invalida automáticamente credenciales que ya pudieron ser robadas?",
+        "¿Tiene un inventario actualizado de qué sistemas corren IIS/ASP.NET en su red?",
+        "¿Cuánto tiempo pasaría entre que se publica una falla crítica y que su equipo confirma exposición?"
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Esto no se cerró. *Sigue* activo.",
+      "body": "El análisis de infraestructura identifica lo que tiene expuesto a internet, antes de que una explotación activa lo encuentre primero.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Portada: 'El parche salió. La explotación sigue activa.'",
+    "Slide: qué pasó — Microsoft corrigió NemesIIS el 8 de diciembre; el 10, ya había webshells en 81 servidores de gobierno de EE. UU.",
+    "Cifra: 3.395 servidores comprometidos en 3.066 organizaciones, según Huntress / SecurityWeek, una semana después.",
+    "Slide: por qué le importa — cerca de 80 agencias de gobierno de EE. UU. afectadas, incluidas NASA y el Departamento de Energía.",
+    "Checklist: qué revisar antes de asumir que ya se parchó.",
+    "Slide de cierre: 'Esto no se cerró, sigue activo', con llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks: SecurityWeek, dic 2026, https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+    "Attackers exploit NemesIIS IIS flaw against US government hosts within hours: letsdatascience.com (citando SOCRadar), dic 2026, https://letsdatascience.com/news/attackers-exploit-nemesiis-iis-flaw-against-us-government-ho-637b7f96"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}

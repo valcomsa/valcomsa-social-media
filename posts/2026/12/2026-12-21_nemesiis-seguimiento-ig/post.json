@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-21_nemesiis-seguimiento-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-21T20:00:00-05:00",
+  "status": "ready",
+  "pillar": "ciberseguridad",
+  "campaign": "no-es-si-es-cuando",
+  "title": "Una semana después de NemesIIS, el conteo de víctimas sigue subiendo",
+  "first_comment": "El parche salió el 8 de diciembre. Siete días después, el número de servidores comprometidos no bajó: subió.",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "*3.395 servidores* siguen comprometidos, una semana después.",
+      "body": "Según SecurityWeek / Huntress, dic 2026.",
+      "image": {
+        "file": "images/01-servidor-datacenter-generico.jpg",
+        "mode": "full",
+        "position": "50% 40%",
+        "brief": "Foto real, sobria, luz fría: rack de servidores o centro de datos, sin logos visibles ni personas identificables, orientación vertical, mínimo 1080x1350.",
+        "rights": "licenciada: Pexels (licencia gratuita)"
+      }
+    },
+    {
+      "layout": "point",
+      "number": "01",
+      "title": "El conteo sigue creciendo",
+      "body": "El 10 de diciembre se hablaba de 81 servidores comprometidos. Hoy Huntress reporta 3.395 servidores en 3.066 organizaciones, y SOCRadar confirma cerca de 80 agencias de gobierno de EE. UU. entre las víctimas, incluidas NASA y el Departamento de Energía."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "Análisis de infraestructura",
+      "headline": "Esto no se cerró. *Sigue* activo.",
+      "body": "El análisis de infraestructura identifica lo que tiene expuesto a internet, antes de que una explotación activa lo encuentre primero.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Rack de servidores en un centro de datos, imagen genérica sin logos ni personas.",
+    "Slide: 'El conteo sigue creciendo' — de 81 servidores el 10 de diciembre a 3.395 servidores en 3.066 organizaciones una semana después, con cerca de 80 agencias de gobierno de EE. UU. afectadas.",
+    "Slide de cierre: 'Esto no se cerró, sigue activo', con llamado a solicitar el análisis de infraestructura de VALCOM."
+  ],
+  "sources": [
+    "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks: SecurityWeek, dic 2026, https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+    "Attackers exploit NemesIIS IIS flaw against US government hosts within hours: letsdatascience.com (citando SOCRadar), dic 2026, https://letsdatascience.com/news/attackers-exploit-nemesiis-iis-flaw-against-us-government-ho-637b7f96"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
