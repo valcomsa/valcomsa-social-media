@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-29_registro-civil-ciberataque-ceo-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-29T11:00:00-05:00",
+  "status": "draft",
+  "pillar": "gobierno-ti",
+  "campaign": "",
+  "title": "Registro Civil: ataque confirmado, filtración descartada",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Ciberataque *confirmado* al Registro Civil. La filtración masiva, no",
+      "body": "Según El Comercio y La Hora, dic. 2026",
+      "image": {"file": "images/01-datacenter-generico.jpg", "mode": "full", "brief": "Infraestructura TI institucional (datacenter, sala de servidores o documento oficial genérico), luz fría, sobria. Sin logos de instituciones reales ni personas identificables.", "rights": "licenciada: Pexels (licencia gratuita), foto de Brett Sayles — publicación autorizada por el CEO bajo su responsabilidad"}
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Qué sí y qué no está confirmado",
+      "title": "El caso, en 4 hechos",
+      "items": [
+        "Confirmado: ataque cibernético el 26-dic; suspendidas cédulas, pasaportes y trámites registrales",
+        "Confirmado: cédulas caducadas válidas hasta el 31 de enero de 2027",
+        "No confirmado: la filtración biométrica — descartada el 28-dic tras evaluación con Cociber",
+        "Mientras tanto: la sola alerta ya activa phishing y suplantación"
+      ]
+    },
+    {
+      "layout": "quote",
+      "text": "Que la filtración no se haya confirmado no significa que el riesgo haya pasado. La prevención no se mide por lo que ya ocurrió, sino por lo que se decide antes de que vuelva a ocurrir.",
+      "author": "Valcom S.A."
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "",
+      "headline": "Refuerce la validación de identidad antes de cerrar el caso",
+      "body": "Si su operación depende de documentos o validaciones de identidad, el riesgo no espera a la forensía.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Infraestructura TI institucional, imagen genérica.",
+    "Lista: qué está confirmado y qué no sobre el ciberataque al Registro Civil de Ecuador.",
+    "Cita de Valcom S.A. sobre prevención: el riesgo no se mide solo por lo confirmado.",
+    "Cierre: solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "https://www.lahora.com.ec/sociedad/registro-civil-de-ecuador-sufre-ataque-cibernetico-que-tramites-estan-suspendidos-y-hasta-cuando-valen-las-cedulas-caducadas-20261227-0035.html",
+    "https://www.elcomercio.com/actualidad/ecuador/registro-civil-descarta-filtracion-datos-ataque-cibernetico-ecuador/",
+    "https://www.eldiario.ec/ecuador/registro-civil-de-ecuador-descarta-filtracion-de-datos-tras-ataque-cibernetico-y-mantiene-suspendidos-varios-servicios-28122026/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
