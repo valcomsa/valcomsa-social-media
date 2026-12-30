@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-31_riesgo-terceros-dias-snappi-cleverreach-ig",
+  "network": "instagram",
+  "format": "carousel",
+  "publish_at": "2026-12-30T17:30:00-05:00",
+  "status": "ready",
+  "pillar": "gobierno-ti",
+  "campaign": "",
+  "title": "Riesgo de terceros: tres proveedores caídos en una semana",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Tres *proveedores* caídos en la misma semana de diciembre",
+      "body": "Según Kathimerini, The Record y SMTPedia, dic. 2026",
+      "image": {"file": "images/01-datacenter-generico.jpg", "mode": "full", "brief": "Infraestructura TI institucional (datacenter, sala de servidores), luz fría, sobria. Sin logos reales ni personas identificables.", "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"}
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Qué pasó esta semana",
+      "title": "El cierre de año, en 3 hechos",
+      "items": [
+        "DIAS (pagos interbancarios, Grecia): ataque con IA el 21-dic; expuso nombres, teléfonos, NIF e IBANs, sin pérdida de fondos",
+        "Snappi (banca digital, Grecia): 20.737 clientes afectados, anunciado el 25-dic",
+        "CleverReach (email marketing, Alemania): acceso el 22-dic; expuso claves DKIM y tokens OAuth"
+      ]
+    },
+    {
+      "layout": "closing",
+      "eyebrow": "",
+      "headline": "La prevención no toma vacaciones",
+      "body": "Tres proveedores distintos, la misma semana de bajo monitoreo. El riesgo de terceros no decide no atacar en diciembre.",
+      "cta": "Solicite su análisis de infraestructura"
+    }
+  ],
+  "alt_text": [
+    "Infraestructura TI institucional, imagen genérica.",
+    "Lista de 3 hechos confirmados: ataques a DIAS, Snappi y CleverReach en diciembre de 2026.",
+    "Cierre: la prevención no toma vacaciones. Solicite su análisis de infraestructura."
+  ],
+  "sources": [
+    "https://greekcitytimes.com/2026/12/25/dias-cyberattack/",
+    "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/",
+    "https://greekcitytimes.com/2026/12/26/snappi-cyberattack/",
+    "https://smtpedia.com/cleverreach-breach-dkim-keys-oauth-tokens/"
+  ],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
