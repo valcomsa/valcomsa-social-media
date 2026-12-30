@@ -13,7 +13,12 @@
       "layout": "cover",
       "headline": "Tres *proveedores* caídos en la misma semana de diciembre",
       "body": "Según Kathimerini, The Record y SMTPedia, dic. 2026",
-      "image": {"file": "images/01-datacenter-generico.jpg", "mode": "full", "brief": "Infraestructura TI institucional (datacenter, sala de servidores), luz fría, sobria. Sin logos reales ni personas identificables.", "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"}
+      "image": {
+        "file": "images/01-datacenter-generico.jpg",
+        "mode": "full",
+        "brief": "Infraestructura TI institucional (datacenter, sala de servidores), luz fría, sobria. Sin logos reales ni personas identificables.",
+        "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"
+      }
     },
     {
       "layout": "list",
@@ -45,7 +50,14 @@
     "https://smtpedia.com/cleverreach-breach-dkim-keys-oauth-tokens/"
   ],
   "buffer": {
-    "post_id": "",
-    "scheduled_at": ""
+    "post_id": "6b3576440ddb17bb3e1537e3",
+    "scheduled_at": "2026-12-30T17:30:00-05:00",
+    "history": [
+      {
+        "post_id": "6b3576440ddb17bb3e1537e3",
+        "status": "scheduled",
+        "at": "2026-12-30T17:30:00-05:00"
+      }
+    ]
   }
 }
