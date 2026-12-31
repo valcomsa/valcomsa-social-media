@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-31_feliz-ano-nuevo-valcom-ig",
+  "network": "instagram",
+  "format": "single",
+  "publish_at": "2026-12-31T10:00:00-05:00",
+  "status": "ready",
+  "pillar": "institucional",
+  "campaign": "fin-de-ano-2026",
+  "title": "Mensaje de fin de año VALCOM",
+  "first_comment": "",
+  "slides": [
+    {
+      "layout": "cover",
+      "headline": "Gracias por un 2026 de *más exigencia*",
+      "body": "En 2027 cumplimos 10 años acompañando la seguridad y la continuidad de nuestros clientes. Feliz año nuevo, de parte de todo el equipo VALCOM.",
+      "image": {"file": "images/01-corredor-datacenter.jpg", "mode": "full", "brief": "Infraestructura TI institucional, sobria, luz fría. Sin logos ni personas.", "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"}
+    }
+  ],
+  "alt_text": [
+    "Mensaje institucional de fin de año de VALCOM S.A."
+  ],
+  "sources": [],
+  "buffer": {
+    "post_id": "",
+    "scheduled_at": ""
+  }
+}
