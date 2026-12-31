@@ -13,7 +13,12 @@
       "layout": "cover",
       "headline": "Gracias por un 2026 de *más exigencia*",
       "body": "En 2027 cumplimos 10 años acompañando la seguridad y la continuidad de nuestros clientes. Feliz año nuevo, de parte de todo el equipo VALCOM.",
-      "image": {"file": "images/01-corredor-datacenter.jpg", "mode": "full", "brief": "Infraestructura TI institucional, sobria, luz fría. Sin logos ni personas.", "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"}
+      "image": {
+        "file": "images/01-corredor-datacenter.jpg",
+        "mode": "full",
+        "brief": "Infraestructura TI institucional, sobria, luz fría. Sin logos ni personas.",
+        "rights": "cedida por el usuario — publicación autorizada por el CEO bajo su responsabilidad"
+      }
     }
   ],
   "alt_text": [
@@ -21,7 +26,15 @@
   ],
   "sources": [],
   "buffer": {
-    "post_id": "",
-    "scheduled_at": ""
+    "post_id": "6b35ddf05871fb99d5ac90cd",
+    "scheduled_at": "2026-12-31T10:00:00-05:00",
+    "history": [
+      {
+        "post_id": "6b35ddf05871fb99d5ac90cd",
+        "status": "scheduled",
+        "at": "2026-12-31T10:00:00-05:00"
+      }
+    ],
+    "linkedin_post_id": "6b35ddf0897ea29066e09b44"
   }
 }
